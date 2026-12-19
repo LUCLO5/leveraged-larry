@@ -1,0 +1,68 @@
+"""Voiceover scripts. Each episode: list of scenes; each scene: list of (who, text). N = narrator, L = Larry."""
+N, L, A, D = "N", "L", "A", "D"   # narrator, Larry, auditor/banker, Linda
+
+EPISODES = {
+    "ep1": dict(module="ep1run", dir="Leveraged_Larry_ep1_100x", final="Leveraged_Larry_ep1_100x", scenes=[
+        [(N, "This man turned ten thousand dollars... into eleven dollars!")],
+        [(N, "Meet Larry. Larry found the one hundred x button.")],
+        [(N, "Ten thousand times one hundred? A one million dollar position. Larry is now a genius!")],
+        [(N, "Then the market moved. Just... one percent."), (N, "Liquidated!")],
+        [(N, "At a hundred x leverage, a one percent move wipes out a hundred percent of your money."), (L, "At least I still have eleven dollars.")],
+        [(N, "Leverage cuts both ways. Follow so you don't become Larry.")],
+    ]),
+    "ep2": dict(module="ep2run", dir="Leveraged_Larry_ep2_Enron", final="Leveraged_Larry_ep2_Enron", scenes=[
+        [(N, "Larry's company was worth seventy billion dollars. One year later? Zero!")],
+        [(N, "Trick number one: count future profits today. It's called mark to market. Deal flops? Profit's already booked.")],
+        [(N, "Trick number two: hide the debt in a totally separate company. Balance sheet says: zero debt.")],
+        [(N, "The auditor's job? Catch this. The auditor:"), (A, "Looks great! Approved.")],
+        [(N, "In two thousand one, the boxes fell out. The stock went from about ninety dollars to under one. Bankrupt!")],
+        [(N, "About twenty thousand jobs, gone. Retirement savings, gone. And the auditor shredded the documents. The whole firm collapsed.")],
+        [(N, "This is why Sarbanes Oxley exists. Follow so you don't become Larry.")],
+    ]),
+    "ep3": dict(module="worldcom", dir="Leveraged_Larry_ep3_WorldCom", final="Leveraged_Larry_ep3_WorldCom", scenes=[
+        [(N, "How to make three point eight billion dollars of expenses... disappear!")],
+        [(N, "Quick accounting lesson. An expense is used up now, so profit drops. An asset lasts for years, so its cost is spread out.")],
+        [(N, "WorldCom paid billions to rent phone lines. That's an expense."), (L, "It's an investment!")],
+        [(N, "And just like that, a loss becomes a profit. Wall Street loved it.")],
+        [(N, "Then the internal auditors checked the receipts. Nope. An expense is an expense.")],
+        [(N, "Final total: about eleven billion dollars of fake numbers. Bankrupt! Bigger than Enron.")],
+        [(N, "If it's used up now, it's an expense. A label doesn't change reality. Follow so you don't become Larry.")],
+    ]),
+    "ep4": dict(module="kelly", dir="Leveraged_Larry_ep4_Kelly", final="Leveraged_Larry_ep4_Kelly", scenes=[
+        [(N, "Larry found a coin that wins sixty percent of the time. He still went broke!")],
+        [(N, "Win, you gain your bet. Lose, you lose it. Sixty percent? Free money!"), (L, "All in!")],
+        [(N, "Four Larrys play the same hundred flips with a hundred dollars each. One bets everything. One bets half. One bets twenty percent. One bets five.")],
+        [(N, "All in Larry: zero. Half Larry: three dollars. Twenty percent Larry: seven hundred forty nine.")],
+        [(N, "That's the Kelly criterion. For even money bets, bet your win chance minus your lose chance. Sixty minus forty: twenty percent.")],
+        [(N, "Bet too big and you lose, even with an edge."), (L, "So... not all in?")],
+        [(N, "Size your bets, or become Larry. Follow for more Larry math.")],
+    ]),
+    "ep5": dict(module="crisis2008", dir="Leveraged_Larry_ep5_2008", final="Leveraged_Larry_ep5_2008", scenes=[
+        [(N, "Larry makes thirty thousand dollars a year. The bank gave him a seven hundred thousand dollar mortgage.")],
+        [(N, "No income? No job? No problem! These were called ninja loans. Real name.")],
+        [(N, "The bank bundled Larry's loan with a thousand others, and sold the bundle to investors around the world.")],
+        [(N, "The rating agency looked at the box and said: triple A. The safest rating there is.")],
+        [(N, "Then banks borrowed about thirty to one to buy more. At thirty x, a three percent drop wipes you out.")],
+        [(N, "Then house prices fell. Everywhere. At once. September two thousand eight: Lehman Brothers. Bankrupt!")],
+        [(N, "Everyone assumed houses don't all fall at the same time. They did! Correlation plus leverage equals disaster.")],
+        [(N, "Triple A doesn't mean safe. Follow so you don't become Larry.")],
+    ]),
+    "ep6": dict(module="simpson", dir="Leveraged_Larry_ep6_Simpsons_Paradox", final="Leveraged_Larry_ep6_Simpsons_Paradox", scenes=[
+        [(N, "Larry beat Linda in every single market. Linda still won!")],
+        [(N, "Bull markets. Larry: ninety percent. Linda: eighty. Larry wins!")],
+        [(N, "Bear markets. Larry: twenty two percent. Linda: ten. Larry wins again!")],
+        [(N, "Now add it all up. Larry: twenty nine percent. Linda: seventy three."), (L, "Wait, what?")],
+        [(N, "The catch is when they traded. Larry traded mostly in hard markets. Linda traded mostly in easy ones. The totals compare the mix, not the skill.")],
+        [(N, "This is Simpson's paradox. A trend in every group can flip when you combine them."), (L, "So I'm... good?")],
+        [(N, "Split the data before you trust the total. Follow for more Larry math.")],
+    ]),
+    "ep7": dict(module="gambler", dir="Leveraged_Larry_ep7_Gamblers_Fallacy", final="Leveraged_Larry_ep7_Gamblers_Fallacy", scenes=[
+        [(N, "Red hit eight times in a row. So Larry bet everything on black.")],
+        [(L, "Eight reds? Black is due!")],
+        [(N, "Spin... red. Again. The wheel has no memory.")],
+        [(N, "Every spin, black is eighteen out of thirty seven. About forty nine percent. After eight reds? Still the same.")],
+        [(N, "Nineteen thirteen, Monte Carlo. Black hit twenty six times in a row. Gamblers kept betting red and lost millions.")],
+        [(N, "The gambler's fallacy: thinking past random results change the next one. Traders do it too."), (L, "It fell five days straight, it has to bounce!")],
+        [(N, "Nothing is due. Follow so you don't become Larry.")],
+    ]),
+}

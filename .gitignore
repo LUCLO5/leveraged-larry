@@ -1,0 +1,9 @@
+models/
+__pycache__/
+*.pyc
+# rendered output (large) -- publish videos as release assets or upload directly
+studio/Leveraged_Larry_*/
+studio/out/
+studio/ep2/
+*.mp4
+*.wav
