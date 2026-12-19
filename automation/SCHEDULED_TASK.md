@@ -17,7 +17,6 @@ You make the next episode of Leveraged Larry, a goofy animated YouTube Shorts / 
 6. Render 3–4 stills at the busiest moments and look at them. Fix overlapping text, text running off-screen or a misplaced Larry. Then `cd studio && python3 make.py <key>`.
 7. Mark the backlog item `"status": "done"` with its `episode` key, then commit the episode code and the backlog (not the video) and push to `main`.
 8. Write the post: a title under 60 characters with the hook, a 2–3 line description ending with "Education and entertainment only. Not financial advice.", the source links, and 3–5 hashtags (#shorts #finance plus the topic).
-9. Post:
-   - If a social-scheduling connector (Metricool or Windsor.ai) is connected, upload the `_VO.mp4` to YouTube Shorts and X as a scheduled **draft** for the next open slot (weekdays, 5 p.m. Phoenix time). Don't publish it directly.
-   - Otherwise send the `_VO.mp4` to me along with the title and description.
-10. Report in 3 lines: the episode made, where it's queued, and anything you couldn't verify.
+9. Host the video: clone the `videos` branch (`git clone --depth 1 -b videos https://github.com/LUCLO5/leveraged-larry vids`), copy the `_VO.mp4` in, commit and push. Its public link is `https://raw.githubusercontent.com/LUCLO5/leveraged-larry/videos/<file name>`.
+10. Post as a draft with the Metricool connector (brand id `9073266`, timezone America/Phoenix): `createScheduledPost` with `draft: true`, provider `youtube`, `youtubeData` = {title, type "short", privacy "public", category "EDUCATION", madeForKids false, isAiGeneratedContent false, tags}, the raw link in `media`, and the date = the run's day at 17:00. If `getBrandSettings` shows an X account (`twitterData`), add provider `twitter` with a short post text. Never publish directly; the owner approves drafts. If Metricool isn't available, send the `_VO.mp4` with the title and description instead.
+11. Report in 3 lines: the episode made, where it's queued, and anything you couldn't verify.
