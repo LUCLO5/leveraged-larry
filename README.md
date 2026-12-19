@@ -32,6 +32,7 @@ Leveraged Larry ([@leveragedlarry](https://www.youtube.com/@leveragedlarry)) is 
 5. 2008
 6. Simpson's paradox
 7. Gambler's fallacy
+8. Prop firms: the tollbooth
 
 ## Quick start
 

@@ -65,4 +65,13 @@ EPISODES = {
         [(N, "The gambler's fallacy: thinking past random results change the next one. Traders do it too."), (L, "It fell five days straight, it has to bounce!")],
         [(N, "Nothing is due. Follow so you don't become Larry.")],
     ]),
+    "ep8": dict(module="propfirm", dir="Leveraged_Larry_ep8_Prop_Firms", final="Leveraged_Larry_ep8_Prop_Firms", scenes=[
+        [(N, "Prop firms don't need you to win! Here's how they get paid.")],
+        [(N, "The deal: pay a fee, pass a challenge, then trade their money and split the profits."), (L, "Free money!")],
+        [(N, "The rules: make about ten percent, but never lose five percent in a day, or ten percent total. One bad day, and you start over.")],
+        [(N, "One survey looked at about three hundred thousand accounts. Fourteen percent passed. Only seven percent ever got paid.")],
+        [(N, "So Larry pays the fee. Fails. Pays again. Fails again. Most fee payers never get funded!")],
+        [(N, "Treat it like a cost, not a lottery ticket. Do the math before you pay."), (L, "One more try...")],
+        [(N, "Know the odds before you pay. Follow so you don't become Larry.")],
+    ]),
 }

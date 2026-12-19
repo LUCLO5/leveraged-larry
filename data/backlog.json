@@ -1,19 +1,126 @@
 {
   "_about": "Episode backlog. status: done | queued | idea. The scheduled task takes the highest-score 'queued' item, then 'idea'. Tools append ideas here; edit freely.",
   "items": [
-    {"id": "ep1-100x", "title": "100x leverage: $10,000 into $11", "kind": "dictionary", "status": "done", "episode": "ep1", "score": 0},
-    {"id": "ep2-enron", "title": "Enron", "kind": "history", "status": "done", "episode": "ep2", "score": 0},
-    {"id": "ep3-worldcom", "title": "WorldCom", "kind": "history", "status": "done", "episode": "ep3", "score": 0},
-    {"id": "ep4-kelly", "title": "Kelly criterion", "kind": "dictionary", "status": "done", "episode": "ep4", "score": 0},
-    {"id": "ep5-2008", "title": "2008 crisis", "kind": "history", "status": "done", "episode": "ep5", "score": 0},
-    {"id": "ep6-simpson", "title": "Simpson's paradox", "kind": "dictionary", "status": "done", "episode": "ep6", "score": 0},
-    {"id": "ep7-gambler", "title": "Gambler's fallacy", "kind": "dictionary", "status": "done", "episode": "ep7", "score": 0},
-    {"id": "prop-firm", "title": "Prop firms: the tollbooth", "kind": "dictionary", "term": "Prop firm evaluation", "hook": "Prop firms don't want you to pass. Here's why.", "status": "queued", "score": 95},
-    {"id": "dotcom-ai", "title": "Dot-com to AI hype", "kind": "history", "ref": "dotcom", "hook": "Larry buys anything with '.com' in the name.", "status": "queued", "score": 92, "note": "Frame AI as 'what hype looks like', not a call on whether it's a bubble."},
-    {"id": "survivorship", "title": "Survivorship bias", "kind": "dictionary", "term": "Survivorship bias", "hook": "Larry copied 10 millionaire traders.", "status": "queued", "score": 90},
-    {"id": "lottery-ev", "title": "Expected value: the daily lottery ticket", "kind": "dictionary", "term": "Expected value", "hook": "Larry buys a lottery ticket every day for 40 years.", "status": "queued", "score": 88},
-    {"id": "backtesting", "title": "Backtesting and overfitting", "kind": "dictionary", "term": "Backtesting", "hook": "Larry's backtest made 900%. Then he went live.", "status": "queued", "score": 87},
-    {"id": "ema-sma-wma", "title": "SMA vs EMA vs WMA", "kind": "technical", "term": "EMA (exponential moving average)", "hook": "Larry learns there are three moving averages. They all disagree.", "status": "queued", "score": 85},
-    {"id": "swing-trading", "title": "Swing trading", "kind": "technical", "term": "Swing trading", "hook": "Larry's swing trade is now a 3-year 'investment'.", "status": "queued", "score": 84}
+    {
+      "id": "ep1-100x",
+      "title": "100x leverage: $10,000 into $11",
+      "kind": "dictionary",
+      "status": "done",
+      "episode": "ep1",
+      "score": 0
+    },
+    {
+      "id": "ep2-enron",
+      "title": "Enron",
+      "kind": "history",
+      "status": "done",
+      "episode": "ep2",
+      "score": 0
+    },
+    {
+      "id": "ep3-worldcom",
+      "title": "WorldCom",
+      "kind": "history",
+      "status": "done",
+      "episode": "ep3",
+      "score": 0
+    },
+    {
+      "id": "ep4-kelly",
+      "title": "Kelly criterion",
+      "kind": "dictionary",
+      "status": "done",
+      "episode": "ep4",
+      "score": 0
+    },
+    {
+      "id": "ep5-2008",
+      "title": "2008 crisis",
+      "kind": "history",
+      "status": "done",
+      "episode": "ep5",
+      "score": 0
+    },
+    {
+      "id": "ep6-simpson",
+      "title": "Simpson's paradox",
+      "kind": "dictionary",
+      "status": "done",
+      "episode": "ep6",
+      "score": 0
+    },
+    {
+      "id": "ep7-gambler",
+      "title": "Gambler's fallacy",
+      "kind": "dictionary",
+      "status": "done",
+      "episode": "ep7",
+      "score": 0
+    },
+    {
+      "id": "prop-firm",
+      "title": "Prop firms: the tollbooth",
+      "kind": "dictionary",
+      "term": "Prop firm evaluation",
+      "hook": "Prop firms don't want you to pass. Here's why.",
+      "status": "done",
+      "score": 95,
+      "episode": "ep8"
+    },
+    {
+      "id": "dotcom-ai",
+      "title": "Dot-com to AI hype",
+      "kind": "history",
+      "ref": "dotcom",
+      "hook": "Larry buys anything with '.com' in the name.",
+      "status": "queued",
+      "score": 92,
+      "note": "Frame AI as 'what hype looks like', not a call on whether it's a bubble."
+    },
+    {
+      "id": "survivorship",
+      "title": "Survivorship bias",
+      "kind": "dictionary",
+      "term": "Survivorship bias",
+      "hook": "Larry copied 10 millionaire traders.",
+      "status": "queued",
+      "score": 90
+    },
+    {
+      "id": "lottery-ev",
+      "title": "Expected value: the daily lottery ticket",
+      "kind": "dictionary",
+      "term": "Expected value",
+      "hook": "Larry buys a lottery ticket every day for 40 years.",
+      "status": "queued",
+      "score": 88
+    },
+    {
+      "id": "backtesting",
+      "title": "Backtesting and overfitting",
+      "kind": "dictionary",
+      "term": "Backtesting",
+      "hook": "Larry's backtest made 900%. Then he went live.",
+      "status": "queued",
+      "score": 87
+    },
+    {
+      "id": "ema-sma-wma",
+      "title": "SMA vs EMA vs WMA",
+      "kind": "technical",
+      "term": "EMA (exponential moving average)",
+      "hook": "Larry learns there are three moving averages. They all disagree.",
+      "status": "queued",
+      "score": 85
+    },
+    {
+      "id": "swing-trading",
+      "title": "Swing trading",
+      "kind": "technical",
+      "term": "Swing trading",
+      "hook": "Larry's swing trade is now a 3-year 'investment'.",
+      "status": "queued",
+      "score": 84
+    }
   ]
 }
