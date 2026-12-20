@@ -121,6 +121,53 @@
       "hook": "Larry's swing trade is now a 3-year 'investment'.",
       "status": "queued",
       "score": 84
+    },
+    {
+      "id": "news-what-an-ipo-is-202612",
+      "title": "What an IPO is",
+      "kind": "news",
+      "score": 70,
+      "hook": "In the news: SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
+      "source": "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings",
+      "source_title": "SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
+      "feed": "SEC press releases",
+      "status": "idea",
+      "added": "2026-12-20"
+    },
+    {
+      "id": "news-accounting-fraud-red-flags-202612",
+      "title": "Accounting fraud red flags",
+      "kind": "news",
+      "score": 82,
+      "hook": "In the news: SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
+      "source": "https://www.sec.gov/newsroom/press-releases/2026-123-sec-charges-co-founders-former-cfo-tennessee-based-whiskey-company-uncle-nearest-fraudulently",
+      "source_title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
+      "feed": "SEC press releases",
+      "status": "idea",
+      "added": "2026-12-20"
+    },
+    {
+      "id": "news-how-interest-rates-move-markets-202612",
+      "title": "How interest rates move markets",
+      "kind": "news",
+      "score": 78,
+      "hook": "In the news: Federal Reserve issues FOMC statement",
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "source_title": "Federal Reserve issues FOMC statement",
+      "feed": "Federal Reserve",
+      "status": "idea",
+      "added": "2026-12-20"
+    },
+    {
+      "id": "chf-2015",
+      "title": "Swiss franc shock",
+      "kind": "history",
+      "ref": "chf-2015",
+      "hook": "Larry's 'safe' currency trade moved 30% in minutes.",
+      "score": 70,
+      "post_on": "2027-01-15",
+      "status": "idea",
+      "added": "2026-12-20"
     }
   ]
 }
