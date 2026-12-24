@@ -168,6 +168,18 @@
       "post_on": "2027-01-15",
       "status": "idea",
       "added": "2026-12-20"
+    },
+    {
+      "id": "news-inflation-and-real-returns-202612",
+      "title": "Inflation and real returns",
+      "kind": "news",
+      "score": 75,
+      "hook": "In the news: Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears",
+      "source": "https://www.marketwatch.com/story/diesel-drops-below-5-a-gallon-for-the-first-time-since-the-summer-easing-inflation-fears-f2ba2f20?mod=mw_rss_topstories",
+      "source_title": "Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears",
+      "feed": "MarketWatch top stories",
+      "status": "idea",
+      "added": "2026-12-24"
     }
   ]
 }
