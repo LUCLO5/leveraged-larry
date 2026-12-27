@@ -180,6 +180,18 @@
       "feed": "MarketWatch top stories",
       "status": "idea",
       "added": "2026-12-24"
+    },
+    {
+      "id": "news-why-markets-crash-202612",
+      "title": "Why markets crash",
+      "kind": "news",
+      "score": 76,
+      "hook": "In the news: Don’t worry too much about a broad stock-market crash. But these two hot sectors are another story.",
+      "source": "https://www.marketwatch.com/story/dont-worry-too-much-about-a-broad-stock-market-crash-but-these-two-hot-sectors-are-another-story-8d6a9507?mod=mw_rss_topstories",
+      "source_title": "Don’t worry too much about a broad stock-market crash. But these two hot sectors are another story.",
+      "feed": "MarketWatch top stories",
+      "status": "idea",
+      "added": "2026-12-27"
     }
   ]
 }
