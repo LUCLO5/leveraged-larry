@@ -192,6 +192,17 @@
       "feed": "MarketWatch top stories",
       "status": "idea",
       "added": "2026-12-27"
+    },
+    {
+      "id": "gamestop",
+      "title": "GameStop short squeeze",
+      "kind": "history",
+      "ref": "gamestop",
+      "hook": "Larry shorted the video game store.",
+      "score": 70,
+      "post_on": "2027-01-28",
+      "status": "idea",
+      "added": "2026-12-29"
     }
   ]
 }
