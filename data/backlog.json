@@ -203,6 +203,42 @@
       "post_on": "2027-01-28",
       "status": "idea",
       "added": "2026-12-29"
+    },
+    {
+      "id": "news-accounting-fraud-red-flags-202701",
+      "title": "Accounting fraud red flags",
+      "kind": "news",
+      "score": 82,
+      "hook": "In the news: SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
+      "source": "https://www.sec.gov/newsroom/press-releases/2026-137-sec-charges-broad-street-capital-markets-its-ceo-head-trader-srn-advisors-its-co-founders-68-million",
+      "source_title": "SEC Charges Broad Street Capital Markets, Its CEO, and Head Trader, and SRN Advisors and Its Co-Founders in $68 Million Fraud Scheme",
+      "feed": "SEC press releases",
+      "status": "idea",
+      "added": "2027-01-01"
+    },
+    {
+      "id": "news-what-an-ipo-is-202701",
+      "title": "What an IPO is",
+      "kind": "news",
+      "score": 70,
+      "hook": "In the news: SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
+      "source": "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings",
+      "source_title": "SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
+      "feed": "SEC press releases",
+      "status": "idea",
+      "added": "2027-01-01"
+    },
+    {
+      "id": "news-how-interest-rates-move-markets-202701",
+      "title": "How interest rates move markets",
+      "kind": "news",
+      "score": 78,
+      "hook": "In the news: Federal Reserve issues FOMC statement",
+      "source": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "source_title": "Federal Reserve issues FOMC statement",
+      "feed": "Federal Reserve",
+      "status": "idea",
+      "added": "2027-01-01"
     }
   ]
 }
